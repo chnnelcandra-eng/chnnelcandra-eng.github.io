@@ -405,6 +405,8 @@
                 aspect-ratio: 16/10;
             }
         }
+        .sk { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+        .sk > div { width: clamp(90px, 14vw, 130px); }
     </style>
 </head>
 
@@ -445,28 +447,28 @@
     <script>
         /* ====== EDIT DATA DI SINI SAJA ====== */
         const D = {
-    nama: ["Eka Candra", "Sukardi"],
-    foto: "foto.jpg",
-    about: "Mahasiswa Sistem Informasi yang fokus pada pengembangan web dengan PHP dan Laravel. Semua proyek saya bisa dilihat di GitHub. Sedang mencari kesempatan magang.",
-    edu: [
-        { th: "2024 – sekarang", judul: "S1 Sistem Informasi", sub: "Universitas Dinamika" },
-        { th: "2021 – 2024", judul: "SMK Jurusan Multimedia", sub: "SMK PGRI Mojoagung" }
-    ],
-    exp: [
-        { judul: "Proyek Mandiri", sub: "Web Developer, GitHub", poin: ["Membangun aplikasi kas dan iuran pemuda RT 01 dengan Laravel", "Membangun aplikasi transaksi dengan PHP"] },
-        { judul: "Freelance", sub: "PT Oceano & PT Consult", poin: ["Membuat sertifikat untuk klien", "Menganalisis kebutuhan klien"] }
-    ],
-    skills: [{ n: "Git", p: 80 }, { n: "JS", p: 70 }, { n: "MySQL", p: 67 }, { n: "Laravel", p: 60 }, { n: "PHP", p: 50 }],
-    projects: [
-        { judul: "UAS Final", link: "https://github.com/chnnelcandra-eng/uas-final", img: "Project.png" }
-        // Tambahkan proyek lain di sini kalau repo dan screenshotnya sudah siap
-    ],
-    contact: [
-        { t: "github.com/chnnelcandra-eng", h: "https://github.com/chnnelcandra-eng" },
+        nama: ["Eka Candra", "Sukardi"],
+        foto: "foto.jpg",
+        about: "Mahasiswa Sistem Informasi yang fokus pada pengembangan web dengan PHP dan Laravel. Semua proyek saya bisa dilihat di GitHub. Sedang mencari kesempatan magang.",
+        edu: [
+            { th: "2024 – sekarang", judul: "S1 Sistem Informasi", sub: "Universitas Dinamika" },
+            { th: "2021 – 2024", judul: "SMK Jurusan Multimedia", sub: "SMK PGRI Mojoagung" }
+        ],
+        exp: [
+            { judul: "Proyek Mandiri", sub: "Web Developer, GitHub", poin: ["Membangun aplikasi kas dan iuran pemuda RT 01 dengan Laravel", "Membangun aplikasi transaksi dengan PHP"] },
+            { judul: "Freelance", sub: "PT Oceano & PT Consult", poin: ["Membuat sertifikat untuk klien", "Menganalisis kebutuhan klien"] }
+        ],
+        skills: [{ n: "Git", p: 80 }, { n: "JS", p: 70 }, { n: "MySQL", p: 67 }, { n: "Laravel", p: 60 }, { n: "PHP", p: 50 }],
+        projects: [
+            { judul: "UAS Final", link: "https://github.com/chnnelcandra-eng/uas-final", img: "Project.png" }
+            // Tambahkan proyek lain di sini kalau repo dan screenshotnya sudah siap
+        ],
+        contact: [
+            { t: "github.com/chnnelcandra-eng", h: "https://github.com/chnnelcandra-eng" },
         { t: "+62 857-7679-4303", h: "https://wa.me/6285776794303" },
         { t: "emailkamu@gmail.com", h: "mailto:emailkamu@gmail.com" }
-    ]
-};
+            ]
+        };
         /* ====== ISI HALAMAN ====== */
         const $ = i => document.getElementById(i);
         const e = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
